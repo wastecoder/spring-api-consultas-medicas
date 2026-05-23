@@ -1,7 +1,6 @@
 # Testes de carga com k6
 
-Scripts para exercitar os relatórios pesados da API e medir o ganho do cache
-introduzido em §11 do `progresso.md`.
+Scripts para exercitar os relatórios pesados da API e medir o ganho do cache.
 
 > Esta pasta **não** entra na imagem Docker (está no `.dockerignore`) e **não**
 > roda no CI — é só para uso local.
